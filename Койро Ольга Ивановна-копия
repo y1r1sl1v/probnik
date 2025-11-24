@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Сайт учителя русского языка и литературы</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f4f8;
+    color: #333;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 55px;
+    font-weight: bold;
+	color:#3d260b;
+    margin-bottom: 10px;
+  }
+
+  .epigraph {
+    font-style: italic;
+    font-size: 15px;
+    text-align:justify;
+    margin-bottom: 8px;
+	font-family: Segoe Script;
+	display: flex;
+  align-items: center;
+  justify-content: right;
+  height: 100px;
+  }
+  .author {
+    font-size: 14px;
+    text-align: right;
+    margin-bottom: 20px;
+	font-family:YU Gothic UI Light;
+  }
+
+  .top-section {
+    margin-bottom: 20px;
+  }
+
+  .info-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    flex-wrap: wrap;
+	 box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .item {
+    min-width: 150px;
+    font-size: 28px;
+  }
+
+  .left {
+    text-align: left;
+  }
+  .center {
+    text-align: center;
+  }
+  .right {
+    text-align: right;
+  }
+
+  .additional-info {
+    background-color: #ffe0b2;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+	 box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .about-container {
+    display: flex;
+    text-align: justify; 
+	width:100%;
+  }
+
+  .about-photo {
+    width:270px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 15px;
+  }
+
+  .about-text {
+    max-width:100%;
+  }
+
+  .about-text p {
+    margin: 0;
+	width:350;
+  }
+
+  .main-content {
+    display: flex;
+    gap: 20px;
+  }
+
+  .menu-block {
+    flex: none;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    height: 370px;
+	width: 270px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .info-block {
+    flex: 2;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 300px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+
+  .menu {
+    list-style: none;
+    padding: 0;
+  }
+
+  .menu li {
+    margin-bottom: 10px;
+	border-bottom: 1px solid #000;
+  }
+
+  .menu a {
+    text-decoration: none;
+    color: #575757;
+    font-weight:bold;
+    cursor: pointer;
+  }
+
+  .menu a:hover {
+   font-size: 17px;
+   color:#eabe7b;
+  }
+  
+   h3{
+    text-align: center;
+	color:#3d260b;
+	font-size:30px;
+  }
+  
+ .sert-photo{
+    width: 1080px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 15px;
+	}
+	
+	.pagination {
+    display: flex;
+    justify-content: center;
+	align-items: flex-end;
+    gap: 10px;
+  }
+
+
+  .pagination button {
+    background-color:  #ffe0b2;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .pagination button:hover {
+    background-color: #f0c584;
+  }
+
+  .pagination button.active {
+    background-color: #f0c584;
+  }
+  
+  h5 {
+ color: black;
+ font-style: bold;
+ font-size:37px;
+ font-family:Times New Roman;
+ text-align: center;
+  }
+  
+  h6 {
+  color: black;
+ font-style: bold;
+ font-size:27px;
+ font-family:Times New Roman;
+ text-align: center;
+  }
+  
+  
+  h8 {
+  color: black;
+ font-size:20px;
+ font-family:Times New Roman;
+ text-align: center;
+  }
+  
+  .9 {
+    width: 400px;
+    height: auto;
+    display: flex;
+	justify-content: center;
+	align-items: center;
+  }
+  
+  .10 {
+    width: 350px;
+    height: auto;
+    display: flex;
+	justify-content: center;
+	align-items: center;
+  }
+  
+  a {
+  font-family:YU Gothic UI Light;
+  font-size:16px;
+color:red;
+text-decoration:none;
+  }
+  
+  h11 {
+  font-family:Times New Roman;
+  font-size:20px;
+  }
+  
+  h12 {
+  font-family:Times New Roman;
+  font-size:17px;
+  }
+  
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Сайт учителя русского языка и литературы</h1>
+  <br>
+  <div class="epigraph">Помните, что даже человек, одаренный печатью гения,<br>
+  ничего не даст не только великого, но и среднего,<br>
+  если не будет адски трудиться.</div>
+  <div class="author">Пётр Ильич Чайковский</div>
+</header>
+
+<div class="top-section">
+  <div class="info-summary">
+<div class="item left"><span style="color:red;">100%</span> Успех учеников</div>
+    <div class="item center"><span style="color:red;">200+</span> Довольных учеников</div>
+    <div class="item right"><span style="color:red;">25+</span> Лет опыта</div>
+  </div>
+</div>
+
+<div class="additional-info">
+  <div class="about-container">
+    <img src="images\Койро Ольга Ивановна.jpg" alt="Мое фото" class="about-photo" />
+    <div class="about-text">
+      <p><span style="color: black; font-style: italic; font-size:45px;font-fanile:Franklin Gothic Book;">Койро Ольга Ивановна
+</span><br><span style="color: black; font-style: italic; font-size:25px;font-family:YU Gothic UI Light;">Учитель русского языка и литературы высшей квалификационной категории</span><br><br><span style="color: black; font-style: italic; font-size:25px;font-family: Segoe Script;">„Я преподаю русский язык и литературу более 25 лет, постоянно совершенствуюсь и развиваюсь вместе со своими учениками. Мой подход — индивидуальный и внимательный к каждому ученику.‟
+</span>
+</p>
+    </div>
+  </div>
+</div>
+
+<div class="main-content">
+
+  <div class="menu-block">
+    <h3>Меню
+</h3>
+    <ul class="menu">
+      <li><a href="#" onclick="loadContent('О себе')">О себе</a></li>
+      <li><a href="#" onclick="loadContent('Нормативно-правовая база')">Нормативно-правовая база</a></li>
+      <li><a href="#" onclick="loadContent('Достижения учащихся')">Достижения учащихся</a></li>
+      <li><a href="#" onclick="loadContent('Методическая книжка')">Методическая копилка</a></li>
+      <li><a href="#" onclick="loadContent('Медиаграмотность')">Медиаграмотность</a></li>
+      <li><a href="#" onclick="loadContent('Фотоальбом')">Фотоальбом</a></li>
+      <li><a href="#" onclick="loadContent('Готовимся к олимпиаде')">Готовимся к олимпиаде</a></li>
+      <li><a href="#" onclick="loadContent('Повышение квалификации')">Повышение квалификации</a></li>
+	  <li><a href="#" onclick="loadContent('Публикации')">Публикации</a></li>
+    </ul>
+  </div>
+
+  <div class="info-block" id="info">
+    <p id="content"></p>
+  </div>
+</div>
+
+<script>
+function showPage(pageNumber) {
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(page => (page.style.display = 'none'));
+  const activePage = document.getElementById('page' + pageNumber);
+  if (activePage) {
+    activePage.style.display = 'block';
+  }
+}
+  function loadContent(section) {
+    const content = document.getElementById('content');
+    switch(section) {
+      case 'О себе':
+        content.innerHTML = `<h11>
+<li>	Автор публикаций (около 40)   и методических пособий
+<br>
+<br>
+<li>	Победитель районного конкурса профессионального мастерства педагогических работников «Учитель года –2005»
+<br>
+<br>
+<li>	Спикер Международного съезда учителей и преподавателей русской словесности, Колпинских краеведческих чтений, а также международных научно-практических конференций по актуальны проблемам лингводидактики и медиаобразования
+<br>
+<br>
+<li>	Диплом I степени республиканского конкурса на лучший план урока и внеклассного мероприятия Международного ОО «Экопроект «Партнерство»
+<br>
+<br>
+<li>	Диплом I степени Международного конкурса эссе «География в моей жизни»
+<br>
+<br>
+<li>	Куратор творческой группы, ставшей обладателем Гран-при и Приза зрительских симпатий VII Республиканского открытого конкурса любительских фильмов имени Юрия Тарича «Я снимаю кино»
+<br>
+<br>
+<li>	Премия специального фонда Президента Республики Беларусь по социальной поддержке одаренных учащихся и студентов (2021)
+<br>
+<br>
+<li>	Диплом I степени Международного конкурса «Лучший кинопедагог-2023»
+<br>
+<br>
+<li>	Подготовила около 50 победителей различных республиканских и международных конкурсов и научно-практических конференций
+<br>
+<br>
+<li>	Есть стобалльники
+</h11>`;
+        break;
+      case 'Нормативно-правовая база':
+        content.innerHTML = `<p>Документы нормативно-правовой базы.</p>`;
+        break;
+      case 'Достижения учащихся':
+        content.innerHTML = `<table border="0" style="width:1020px; border-collapse: collapse; margin: auto; display: block;">
+  <tr>
+  <tr>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/1.jpg" alt="Фотография 1" style="width:500px; height:auto;">
+    </td>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/2.jpg" alt="Фотография 2" style="width:500px; height:auto;">
+    </td>
+  </tr>
+  <tr>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/3.jpg" alt="Фотография 3" style="width:500px; height:auto;">
+    </td>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/4.jpg" alt="Фотография 4" style="width:500px; height:auto;">
+    </td>
+  </tr>
+   <tr>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/5.jpg" alt="Фотография 3" style="width:500px; height:auto;">
+    </td>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/6.jpg" alt="Фотография 4" style="width:500px; height:auto;">
+    </td>
+  </tr>
+   <tr>
+    <td style="padding: 10px; text-align: center;">
+      <img src="images/7.jpg" alt="Фотография 3" style="width:500px; height:auto;">
+    </td>
+	</tr>
+</table>`;
+        break;
+      case 'Методическая копилка':
+        content.innerHTML = `<p>Материалы для методической работы.</p>`;
+        break;
+      case 'Медиаграмотность':
+        content.innerHTML = `<img src="images/Sertificat.jpg" alt="Сертификат1" class="sert-photo" />`;
+        break;
+      case 'Фотоальбом':
+        content.innerHTML = `<p>Фотографии мероприятий и учителей.</p>`;
+        break;
+      case 'Готовимся к олимпиаде':
+        content.innerHTML = `<p>Советы по подготовке к олимпиадам.</p>`;
+        break;
+      case 'Повышение квалификации':
+        content.innerHTML = `<div id="pagination-content">
+<div class="page" id="page1">
+  <h5>ЛЕТНЯЯ ШКОЛА ДЛЯ УЧИТЕЛЕЙ ЛИТЕРАТУРЫ<br>В ЯСНОЙ ПОЛЯНЕ</h5>
+  <h6>(28 июля - 2 августа 2019)</h6>
+  <br>
+  <h12><span style="color: black; font-weight: bold; font-size:19px;font-family:Times New Roman; text-align: center;">Организаторы:</span> музей-усадьба Л.Н. Толстого «Ясная Поляна», ассоциация «Гильдия словесников», Национальный исследовательский университет «Высшая школа экономики».</h12>
+  <br><br>
+  <div style="text-align: center;">
+    <img src="images/9.jpg" alt="9" style="width: 600px; height: auto;" />
+  </div><br><br>
+  <div style="text-align: center;">
+    <img src="images/10.jpg" alt="10" style="width: 350px; height: auto;" />
+  </div>
+</div>
+
+<div class="page" id="page2" style="display:none;">
+  <h5>ПЕРВЫЙ РЕСПУБЛИКАНСКИЙ КРАЕВЕДЧЕСКИЙ ФОРУМ</h5>
+  <h6>В рамках Года малой родины</h6>
+  <br>
+  <div style="text-align: center;">
+    <h12>Первый республиканский краеведческий форум прошел 12-13 марта 2019 года и собрал в столице почти три сотни краеведов, сотрудников музеев и библиотек, преподавателей и студентов из разных регионов — всех тех, кто интересуется историческими, культурными и природными особенностями наших городов и сел. Масштабное мероприятие провели совместно Национальный исторический музей и Белорусский фонд культуры при поддержке Министерства информации и Министерства культуры, Союза писателей Беларуси, Национальной библиотеки, Издательского дома «Звязда».</h12>
+    <br><br>
+  </div>
+  <div style="text-align: center;">
+    <img src="images/11.jpg" alt="11" style="width: 600px; height: auto;" />
+    <img src="images/12.jpg" alt="12" style="width: 350px; height: auto;" />
+  </div>
+  <br><br>
+  <div style="text-align: center;">
+    <img src="images/13.jpg" alt="13" style="width: 500px; height: auto;" />
+    <img src="images/14.jpg" alt="14" style="width: 350px; height: auto;" />
+  </div>
+</div>
+
+<div class="page" id="page3" style="display:none;">
+   <img src="images/8.jpg" alt="8" class="sert-photo" />
+</div>
+</div>
+
+  <div class="pagination">
+  <button onclick="showPage(1)">1</button>
+  <button onclick="showPage(2)">2</button>
+  <button onclick="showPage(3)">3</button>
+</div>`;
+        break;
+      case 'Публикации':
+        content.innerHTML = `<div id="pagination-content">
+<div class="page" id="page4">
+  <h5>Печатные издания и публикации (2002-2020)</h5>
+  <br>
+  <h8>1.	Койро, О.И. Эти старые, старые сказки! (Литературная игра «Брейн-ринг»  по сказкам Х.К. Андерсена) / О.И. Койро // Русский язык и литература. – 2002. – №5. <br><br>
+2.	Койро, О.И. Обобщающие слова при однородных членах предложения (Урок углубленного повторения по  разноуровневой технологии в VIII классе)                             / О.И.Койро // Русский язык и литература. – 2003. – №1.  <br><br>
+3.	Койро, О.И. Штрихи к портрету С. Есенина (Литературно-музыкальная гостиная) / О.И.Койро // Русский язык и литература. – 2005. – №10. <br><br>
+4.	Койро, О.И. Сказуемое. Типы сказуемого (система уроков в 8 кл.) / О.И.Койро // Русский язык и литература. – 2005. – № 11. <br><br>
+5.	Койро, О.И. На пути к звёздам. Урок-размышление по творчеству                                М. Ю. Лермонтова (10 кл.) / О.И. Койро // Открытый урок. – 2006. – № 3.<br><br>
+6.	Койро, О.И. Второстепенные члены предложения (урок в 5 кл.) / О.И. Койро // Русский язык и литература. – 2007. – № 9. <br><br>
+7.	Койро, О.И. Пушкинский музыкальный календарь / О.И. Койро // Русский язык и литература. – 2008. – № 2, 5.<br><br>
+8.	Койро, О.И. Литературно-спортивная эстафета как форма внеклассной работы по русскому языку  / О.И. Койро // Русский язык и литература. – 2010. – № 6.<br> <br>
+9.	Койро, О.И. Кроссворды на уроках русской литературы / О.И. Койро // Русский язык и литература. – 2011. – № 2. <br><br>
+10.	Койро, О.И. Трагедия У. Шекспира «Ромео и Джульетта» в искусстве /                        О.И. Койро // Русский язык и литература.– 2011. – № 8.<br><br>
+11.	Койро, О.И. Надежда на возможность летать... / О. И. Койро // Образование Минщины. – 2014. –  №3 (50) <br><br>
+12.	Койро, О.И. Памятки по русскому языку. 6 класс / сост. О. И. Койро. — Мозырь : Белый Ветер, 2014. — 75 с.<br><br>
+13.	Койро, О.И. Памятки по русскому языку. 7 класс / сост. О. И. Койро. — Мозырь : Белый Ветер, 2014. — 67 с.<br><br>
+14.	Койро, О.И. Памятки по русскому языку. 8 класс / сост. О. И. Койро. — 2-е изд. — Мозырь : Белый Ветер, 2014. — 46  с.<br><br>
+15.	Койро, О.И. Памятки по русскому языку. 9 класс / сост. О. И. Койро. — 2-е изд. — Мозырь : Белый Ветер, 2014. — 54 с.<br><br>
+16.	Койро, О.И. Памятки по русскому языку. 10 класс / сост. О. И. Койро. — Мозырь : Белый Ветер, 2014. — 91 с.<br><br>
+17.	Койро, О.И. Памятки по русскому языку. 11 класс / сост. О. И. Койро. — Мозырь : Белый Ветер, 2014. — 75 с.<br><br>
+18.	Койро, О.И. Русский язык в схемах и таблицах : справочник для учащихся / О. И. Койро. — Мозырь : Белый Ветер, 2014. — 102 с.<br><br>
+19.	Койро, О.И. Памятки по русскому языку. 5 класс / сост. О. И. Койро. — Мозырь : Белый Ветер, 2015. — 75 с.<br><br>
+20.	Койро, О. И. Планы-конспекты уроков русского языка. 11 класс (II полугодие) : пособие для педагогов учреждений общего среднего образования / О. И. Койро. — Мозырь : Белый Ветер, 2015. — 186  с. <br><br>
+21.	Винник, И.Р. Программный комплекс «Русский язык. Обобщение и систематизация» / И.Р. Винник, О. И. Койро,  Е. А. Моховикова, Т. И. Саевич. – Научно – производственное частное унитарное предприятие «Инфотриумф», — 2015.<br><br>
+22.	Ребенчук,  А. В. Архетип волка в литературе / А.В Ребенчук // Первый шаг в науку. Сборник научных статей учащейся молодежи . ВЫПУСК № 10 – 2016 г. – 328 с.<br><br>
+23.	Ребенчук,  А. В. Архетип волка в литературе / А.В Ребенчук // Вышгород-2016. Маркеловские чтения. Тезисы докладов XII Открытой гуманитарной конференции школьных исследовательских работ. – Москва, 2016 г. – 160 с.<br><br>
+24.	Койро, О.И. Чередующиеся гласные в корне слова / О.И. Койро // Русский язык и литература.– 2016. – № 12.<br><br>
+25.	Койро, О.И. Смысловая сторона слова. Лексическое и грамматическое значение слов. / О.И. Койро // Уроки русского языка+ : пособие для педагогов, преподающих русский язык  10-м классе на повышенном уровне /  Боровая И.Н. [и др.] ; под общ. ред. Е.А. Моховиковой ; Мин. обл. ин-т развития образования. – Минск : Мин. обл. ин-т развития образования, 2017. – 148 с.<br><br>
+26.	Койро, О.И. Омонимы и их употребление в речи. / О.И. Койро // Уроки русского языка+ : пособие для педагогов, преподающих русский язык  10-м классе на повышенном уровне /  Боровая И.Н. [и др.] ; под общ. ред. Е.А. Моховиковой ; Мин. обл. ин-т развития образования. – Минск : Мин. обл. ин-т развития образования, 2017. – 148 с.<br><br>
+27.	Койро, О.И. Реализации пространства образовательной экспедиции как условия создания школьного просветительского фильма / О. И. Койро, Л. Г. Ольгомец // Могилевский фестиваль науки: сборник материалов / М-во образования Респ. Беларусь, М-во науки и высшего образования Рос. Федерации, Белорус.-Рос. ун-т, Могилев. гор. исполн. ком.; редкол.: В.М Пашкевич (гл.ред.) [и др.]. – Могилев: Белорус.-Рос. Ун-т, 2019. – 67 с. <br><br>
+28.	Койро, О.И. Документальный учебный фильм как результат комплексной  краеведческой экспедиции / О. И. Койро, Л. Г. Ольгомец // Колпинские чтения по краеведению и туризму. Материалы межрегиональной с международным участием научно-практической конференции 26 марта 2019 года / отв.ред. С.И Махов, Н.Е. Самсонова, Д.А. Субето, В.Д. Сухоруков. Научный редактор А.А. Соколова. В 2-х частях. Часть II. – СПб.: РГПУ им. А.И.Герцена; ЛОИРО, 2019. – 412с. <br><br>
+29.	Ольгомец, Л. Г. Геологический памятник как объект межпредметного взаимодействия / О. И. Койро, Л. Г. Ольгомец, Е. В. Полещук. // Актуальные проблемы охраны геологического наследия в Беларуси: сборник статей / Белорусский государственный университет. – Минск: Право и экономика, 2020. – 176 с.<br><br>
+30.	Данилкович, В. Популяризация объекта культурного наследия инструментами интерактивного картографирования / В. Данилкович, А. Пазнякова,  А. Филиппович,  О.И. Койро, Л.Г. Ольгомец // «Молодежь в науке – 2019: первый шаг в науку». Тезисы докладов XVI Международной научной конференции молодых ученых (Минск, 14–17 октября 2019 г.) / Нац. акад. наук Беларуси, Совет молодых ученых – Минск: Беларуская навука, 2019 – 354 с. <br><br>
+31.	Ольгомец,  Л. Г. Развитие медийно-информационой грамотности средствами междисциплинарной интеграции / О. И. Койро, Л. Г. Ольгомец // Сборник VІ Республиканской научно-практической конференции «Научно-методическое сопровождение повышения квалификации педагогов: опыт, проблемы, перспективы», Могилев, 2020<br><br>
+32.	Корзун, А. Мифологема лабиринта в художественном пространстве русской поэзии кон. XIX – нач. XXI вв / А. Корзун, В. Валеватая, В. Титова // Вышгород-2020. Маркеловские чтения. Тезисы докладов XVI Открытой гуманитарной конференции школьных исследовательских работ. – Москва, 2020 г. – 76 с.<br><br>
+33.	Койро, О.И Формирование медийной и презентационной культуры учащегося при изучении творчества И. А. Бунина в 10 классе // Современное состояние медиаобразования в России в контексте мировых тенденций. Материалы II международной научной конференции. Таганрог, 15 октября 2020 г. : сборник статей / И. В. Челышева, отв. ред. — Москва ; Берлин : Директ-Медиа,2020. — 524 с. <br><br>
+34.	Ольгомец, Л.Г., Койро О.И. Формирование презентационной компетентности учащегося через реализацию тематических медиапроектов // ByProject 2020: сборник цифровых материалов III Международной неоконференции   / Н.П. Макарова  (отв. ред.).  – Гродно: ГрГУ, 2020. – 198 с. – Рус. – Деп. в ГУ «БелИСА» 30.10.2020 № Д202027 <br><br>
+35.	Койро, О.И. Формирование презентационной грамотности учащихся (на примере изучения творчества Н.А.Некрасова) // Русский язык и литература, 2020, №10.<br><br>
+36.	Ольгомец, В.В. Создание интерактивного картографического продукта для популяризации уникальных геодезических открытий Иосифа Ходзько // Ольгомец В.В, Березовский Б.М., Ольгомец, Л.Г., Койро О.И. //  ГИС-технологии в науках о Земле [Электронный ресурс] : материалы респ. науч.-практ. семинара студентов и молодых ученых, Минск, 18 нояб.2020 г. / Белорус. гос. ун-т ; редкол.: Н. В. Жуковская (гл. ред.), О. М. Ковалевская. – Минск : БГУ, 2020. – 1 электрон. опт. диск (СD-ROM). – 181 с.<br><br>
+37.	Койро, О.И. Служебные части речи. Междометие. Звукоподражание. План-конспект урока русского языка в 10 кл. // Русский язык и литература, 2020, №12.<br><br>
+</h8>
+</div>
+
+<div class="page" id="page5" style="display:none;">
+  <h5>Публикации</h5>
+  <br>
+ <li> <a href="files/chast.pdf" target="_blank">Сборник тезисов VI  Республиканской научно-практической конференции с международным участием 22 мая 2020 года</a><br>
+ <li><a href="files/othody.pdf" target="_blank">Отходы в школе:уроки и практические действия</a><br>
+  </div>
+</div>
+
+  <div class="pagination">
+  <button onclick="showPage(4)">Список</button>
+  <button onclick="showPage(5)">Материалы</button>
+</div>`;
+		break;
+      default:
+        content.innerHTML = `<p></p>`;
+    }
+  }
+</script>
+
+</body>
+</html>
